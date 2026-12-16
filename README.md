@@ -177,7 +177,7 @@ if __name__ == "__main__":
   
   ### ⚡ Recent Activities
   <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#39](https://github.com/equipe-projetos/DinoMath-Run/issues/39) in [equipe-projetos/DinoMath-Run](https://github.com/equipe-projetos/DinoMath-Run)
+1. ❌ Closed PR [#1](https://github.com/kelvin-oliveira-dev/tex-template/pull/1) in [kelvin-oliveira-dev/tex-template](https://github.com/kelvin-oliveira-dev/tex-template)
   <!--END_SECTION:activity-->
 </details>
 
