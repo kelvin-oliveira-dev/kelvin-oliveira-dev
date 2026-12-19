@@ -177,7 +177,7 @@ if __name__ == "__main__":
   
   ### ⚡ Recent Activities
   <!--START_SECTION:activity-->
-1. ❌ Closed PR [#1](https://github.com/kelvin-oliveira-dev/tex-template/pull/1) in [kelvin-oliveira-dev/tex-template](https://github.com/kelvin-oliveira-dev/tex-template)
+1. ℹ️ Labeled PR [#2](https://github.com/kelvin-oliveira-dev/tex-template/pull/2) in [kelvin-oliveira-dev/tex-template](https://github.com/kelvin-oliveira-dev/tex-template)
   <!--END_SECTION:activity-->
 </details>
 
